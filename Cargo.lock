@@ -27,7 +27,7 @@ checksum = "1fadb8ae8566dec99ffaa2a59133844d53e8469182cc49fe32cc7471af01001f"
 
 [[package]]
 name = "proof-statement-cert"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "claim-sufficiency-cert",
  "determinism-cert",
