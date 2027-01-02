@@ -1,6 +1,6 @@
 # proof-statement-cert 0.1.0 — RESULTS
 
-Prototype. `publish = false`. Nothing was published.
+Prototype session. `publish = false`. Nothing was published in that session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 ## 0. Pre-registration
 

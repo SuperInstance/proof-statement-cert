@@ -106,7 +106,7 @@ device-agreement judge.
 
 MSRV is 1.75, inherited from `claim-sufficiency-cert` 0.1.0 and
 `determinism-cert` 0.1.3. The crate has no third-party dependencies.
-`publish = false`.
+`publish = false` at the 0.1.0 session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 ## What this does not do
 
@@ -120,3 +120,7 @@ MSRV is 1.75, inherited from `claim-sufficiency-cert` 0.1.0 and
 Quoted board sentences, with fetch dates and labels, are in
 `docs/source/BOARD-SENTENCES.md`. The frozen battery is
 `PRE-REGISTRATION.md`.
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
